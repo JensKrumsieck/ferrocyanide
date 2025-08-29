@@ -24,7 +24,7 @@ tower-http = { version = "0.6.2", features = [
     "decompression-full",
 ] }
 tracing = "0.1.41"
-tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 walkdir = "2.5.0"
 
 # The profile that 'dist' will build with
